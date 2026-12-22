@@ -65,72 +65,71 @@ export const portfolioData = {
   ] as Education[],
   projects: [
     {
-      id: "shopsphere",
-      title: "ShopSphere",
-      subtitle: "Scalable Full-Stack E-Commerce Platform",
-      period: "Apr 2025 – Jun 2025",
+      id: "kinetic-09",
+      title: "KINETIC // 09",
+      subtitle: "Limited-Edition Streetwear & Sneaker Drop Platform",
+      period: "2026",
       category: "Full Stack",
       featured: true,
       description:
-        "A full-featured, scalable e-commerce application equipped with end-to-end shopping flows, administrative control panels, and high-performance caching.",
+        "A modern full-stack e-commerce platform engineered for high-concurrency sneaker & technical streetwear drops with atomic stock reservations, real-time SSE inventory telemetry, and multi-gateway payments.",
       techStack: [
-        "React",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "Redis",
-        "Cloudinary",
-        "JWT",
-        "Tailwind CSS"
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "Framer Motion",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Stripe & Razorpay"
       ],
       highlights: [
-        "Built a scalable e-commerce platform supporting authentication, product catalog, shopping cart, and secure checkout.",
-        "Implemented role-based dashboards for customers and administrators with protected REST APIs.",
-        "Developed advanced product filtering, search, sorting, pagination, and category management.",
-        "Integrated Cloudinary for optimized image uploads and media storage.",
-        "Designed order management, inventory tracking, coupon system, and wishlist functionality.",
-        "Improved performance using caching strategies, lazy loading, and optimized MongoDB queries.",
-        "Deployed production-ready frontend and backend with secure authentication and responsive UI."
+        "Engineered 10-minute atomic checkout stock reservations in PostgreSQL to prevent overselling during limited drops.",
+        "Built real-time inventory telemetry via Server-Sent Events (SSE) pushing live variant availability across open sessions.",
+        "Integrated multi-gateway payments (Razorpay + Google Pay UPI & Stripe Checkout) with HMAC-SHA256 / idempotent webhook verification.",
+        "Implemented an order state machine (pending -> paid -> packed -> shipped -> delivered) with print-optimized tax invoices.",
+        "Built a role-based Admin Console for KPI metrics, live per-size inventory adjustments, and 1-click Demo Buyer/Admin sign-in."
       ],
       metrics: [
-        "Role-Based Access Control",
-        "Redis Cache Integration",
-        "Cloudinary Media CDN"
+        "Atomic Stock Reservations",
+        "SSE Live Inventory",
+        "Stripe & Razorpay UPI"
       ],
-      githubUrl: "https://github.com/aryankumar213/shopsphere"
+      liveUrl: "https://kinetic-09.vercel.app",
+      githubUrl: "https://github.com/aryankumar213/kinetic-09"
     },
     {
-      id: "realtime-chat",
-      title: "Real-Time Chat Application",
-      subtitle: "Instant Messaging Platform with Presence Tracking",
-      period: "Mar 2025 – May 2025",
+      id: "relay-ai",
+      title: "Relay AI",
+      subtitle: "Real-Time Team Chat & Built-in Engineering Copilot",
+      period: "2026",
       category: "Real-Time",
       featured: true,
       description:
-        "Modern real-time communication platform powered by WebSockets, featuring live online presence, secure cookie authentication, and persistent media sharing.",
+        "An AI-native, full-stack real-time team workspace with live channel messaging, threaded replies, typing indicators, and an @RelayAI streaming copilot.",
       techStack: [
-        "Socket.IO",
-        "React",
-        "Node.js",
-        "Express",
-        "MongoDB",
-        "Zustand",
-        "JWT",
-        "Cloudinary"
+        "Next.js 15",
+        "React 19",
+        "TypeScript",
+        "Tailwind CSS v4",
+        "PostgreSQL",
+        "Drizzle ORM",
+        "Server-Sent Events",
+        "Gemini / OpenAI"
       ],
       highlights: [
-        "Developed a real-time chat application using Socket.IO enabling instant communication.",
-        "Implemented JWT authentication with secure HTTP-only cookies and protected RESTful APIs.",
-        "Built real-time online/offline presence tracking with synchronized UI updates.",
-        "Integrated Cloudinary for secure media uploads and image sharing.",
-        "Managed authentication and messaging state using Zustand for optimal client performance.",
-        "Added profile management and responsive UI workflows.",
+        "Built real-time multi-user sync via SSE for live channel messages, nested thread replies, emoji reactions, typing indicators, and online presence.",
+        "Integrated @RelayAI streaming copilot supporting Google Gemini and OpenAI with a context-aware built-in streaming fallback.",
+        "Added 1-click channel summarization and action-item extraction into a persistent PostgreSQL task checklist.",
+        "Implemented smart reply chips, fenced code blocks with 1-click copy, pinned messages, and Cmd+K / Ctrl+K command palette search.",
+        "Secured authentication with JWT HTTP-only cookies (jose), bcryptjs, Zod validation, and 1-click demo teammate switching."
       ],
       metrics: [
-        "Sub-100ms WebSocket Delivery",
-        "HTTP-only Cookie Auth",
-        "Zustand Reactive State"
+        "SSE Real-Time Sync",
+        "Streaming AI Copilot",
+        "PostgreSQL + Drizzle"
       ],
+      liveUrl: "https://realtime-chat-app-opal-one.vercel.app",
       githubUrl: "https://github.com/aryankumar213/realtime-chat-app"
     },
     {

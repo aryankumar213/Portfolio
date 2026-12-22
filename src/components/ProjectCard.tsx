@@ -1,6 +1,7 @@
 "use client";
 
-import { Calendar, Layers } from "lucide-react";
+import { Calendar, Layers, ExternalLink } from "lucide-react";
+import { GithubIcon } from "./Icons";
 import { Project } from "@/data/portfolioData";
 
 interface ProjectCardProps {
@@ -72,7 +73,7 @@ export default function ProjectCard({ project }: ProjectCardProps) {
         )}
 
         {/* Tech Stack Pills */}
-        <div className="flex flex-wrap gap-1.5">
+        <div className="flex flex-wrap gap-1.5 mb-6">
           {project.techStack.map((tech) => (
             <span
               key={tech}
@@ -82,6 +83,31 @@ export default function ProjectCard({ project }: ProjectCardProps) {
             </span>
           ))}
         </div>
+      </div>
+
+      {/* External Links */}
+      <div className="pt-4 border-t border-zinc-100 flex items-center justify-between gap-3">
+        <a
+          href={project.githubUrl}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-700 hover:text-zinc-950 transition-colors"
+        >
+          <GithubIcon className="w-4 h-4" />
+          <span>GitHub</span>
+        </a>
+
+        {project.liveUrl && (
+          <a
+            href={project.liveUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-emerald-700 hover:text-emerald-800 transition-colors"
+          >
+            <span>Live Demo</span>
+            <ExternalLink className="w-3.5 h-3.5" />
+          </a>
+        )}
       </div>
     </div>
   );
